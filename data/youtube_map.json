@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-11-28T13:00:08.118546Z",
-  "total_videos": 670,
+  "last_updated": "2026-11-29T11:05:07.665731Z",
+  "total_videos": 671,
   "videos": [
+    {
+      "video_id": "VZ3Kiws6wwo",
+      "title": "Network Vendor Bake-Off: How We Tested Four Vendors #shorts",
+      "title_norm": "network vendor bakeoff how we tested four vendors shorts",
+      "url": "https://www.youtube.com/watch?v=VZ3Kiws6wwo",
+      "published_at": "2026-11-28T13:03:31Z"
+    },
     {
       "video_id": "jFyGw6lInsw",
       "title": "November 27, 2026",
