@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-11-29T11:05:07.665731Z",
-  "total_videos": 671,
+  "last_updated": "2026-11-29T13:00:07.403393Z",
+  "total_videos": 672,
   "videos": [
+    {
+      "video_id": "OxztAPJYHTI",
+      "title": "AI in Production: How to Prove It’s Worth the Trust #shorts",
+      "title_norm": "ai in production how to prove its worth the trust shorts",
+      "url": "https://www.youtube.com/watch?v=OxztAPJYHTI",
+      "published_at": "2026-11-29T12:58:28Z"
+    },
     {
       "video_id": "VZ3Kiws6wwo",
       "title": "Network Vendor Bake-Off: How We Tested Four Vendors #shorts",
