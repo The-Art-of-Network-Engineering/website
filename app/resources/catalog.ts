@@ -17,6 +17,7 @@ export const certifications: Link[] = [
   { name: 'Wireshark Certified Network Analyst (WCNA)', href: 'https://www.wiresharktraining.com/certification.html', note: 'The recognized credential for packet analysis. If you live in pcaps, this one carries weight.' },
   { name: 'Professor Messer Security+ Training', href: 'https://www.professormesser.com/security-plus/sy0-701/sy0-701-training-course/', note: 'Free video course covering the CompTIA Security+ objectives, a common entry point for engineers moving into security roles.' },
   { name: 'NIST Cybersecurity Framework', href: 'https://www.nist.gov/cyberframework', note: 'Vendor-neutral reference for how organizations identify, protect, detect, respond, and recover. Helps network engineers understand how security work is structured.' },
+  { name: 'Cisco Networking Academy', href: 'https://www.netacad.com/', note: 'Free self-paced courses covering networking fundamentals through more advanced topics. A good structured path if you are using NOC experience as a base to grow.' },
 ];
 
 export const courses: Link[] = [
@@ -80,6 +81,7 @@ export const blogs: Link[] = [
   { name: 'Kentik Blog', href: 'https://www.kentik.com/blog/', note: 'Network observability and analysis perspectives from a company that lives in flow data and BGP.' },
   { name: 'Brendan Gregg\'s Linux Performance page', href: 'https://www.brendangregg.com/linuxperf.html', note: 'A collected set of tools, methods, and diagrams for finding performance problems on Linux systems. Useful when a network issue turns out to be a host or kernel issue.' },
   { name: 'Krebs on Security', href: 'https://krebsonsecurity.com/', note: 'Long-running blog covering breaches, fraud, and threat actors in detail. Good for staying current on real-world security incidents.' },
+  { name: 'NetworkToCode Blog', href: 'https://blog.networktocode.com/', note: 'Posts from a network automation consultancy covering real workflows with tools like Nornir, Netmiko, and NetBox. Good for seeing how teams actually structure day-to-day automation.' },
 ];
 
 export const outageMaps: Link[] = [
@@ -223,6 +225,7 @@ export const books: Link[] = [
   { name: 'The Phoenix Project — Gene Kim et al.', href: 'https://itrevolution.com/product/the-phoenix-project/', note: 'A novel about an IT department under fire. Required reading for anyone working at the application/infra boundary.' },
   { name: 'Google SRE Book: Change Management (Release Engineering & related chapters)', href: 'https://sre.google/sre-book/release-engineering/', note: 'Free online book that explains how Google handles releases and changes with safety in mind. Useful for anyone building a change process that reduces risk.' },
   { name: 'Atlassian Change Management Guide', href: 'https://www.atlassian.com/itsm/change-management', note: 'A free guide covering change types, approval workflows, and post-change review. A solid starting point for setting up a sane change process.' },
+  { name: 'Google SRE Book: Managing Incidents', href: 'https://sre.google/sre-book/managing-incidents/', note: 'Free online chapter from Google on running incidents and the role of clear documentation and roles during a change gone wrong. Useful for anyone building a change or incident process.' },
 ];
 
 export const biases: Link[] = [
