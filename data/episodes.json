@@ -7,6 +7,29 @@
   },
   "episodes": [
     {
+      "id": "Buzzsprout-20183401",
+      "slug": "how-does-a-movie-theater-manager-end-up-in-the-devnet-500",
+      "title": "How Does a Movie Theater Manager End Up in the DevNet 500?",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "durationSeconds": 3197,
+      "audioUrl": "https://www.buzzsprout.com/2127872/episodes/20183401-how-does-a-movie-theater-manager-end-up-in-the-devnet-500.mp3",
+      "showNotesHtml": "<p>How does a movie theater manager end up in the DevNet 500?</p><p>Long before Kelvin Brooks had a career in network engineering, he was writing BASIC programs on a VTech children’s computer. Years later, while managing a movie theater, he was building automations that were adopted by other locations and caught the attention of corporate leadership.</p><p>Programming was never just a job for Kelvin. It was how he solved problems.</p><p>In this episode of The Art of Network Engineering, recorded at Network Field Day 41, Andy sits down with Kelvin to explore his career, his passion for automation, and what it took to become one of the first 500 people in the world to earn a Cisco DevNet certification.</p><p>We discuss:<br />* Building technical skills outside of traditional IT roles<br />* Overcoming resistance to network automation<br />* Finding your niche through complementary technical skills<br />* Balancing technical breadth and depth<br />* Advocating for yourself and communicating your value<br />* Navigating certification failures and developing effective study habits<br />* Building confidence through community involvement<br />* The importance of testing in AI-assisted software development</p><p>Kelvin also shares his perspective on Cisco’s CCNA Automation certification and why network engineers don’t need to become experts in every technology to build successful careers.</p><p>Connect with Kelvin Brooks:<br /><a href=\"https://qwertysage.com\" rel=\"noopener noreferrer\" target=\"_blank\">https://qwertysage.com</a></p><p>Explore our free networking and automation resources:<br /><a href=\"https://artofnetworkengineering.com/resources\" rel=\"noopener noreferrer\" target=\"_blank\">https://artofnetworkengineering.com/resources</a></p><p>It’s all about the journey.</p><p><a target=\"_blank\" href=\"https://www.buzzsprout.com/2127872/fan_mail/new\" rel=\"noopener noreferrer\">Send us Fan Mail</a></p> <p><a rel=\"noopener noreferrer\" href=\"https://www.buzzsprout.com/2127872/support\" target=\"_blank\">Support the show</a></p><p>For everything AONE:  <a href=\"https://artofnetworkengineering.com/\" rel=\"noopener noreferrer\" target=\"_blank\">https://artofnetworkengineering.com/</a></p>",
+      "summary": "How does a movie theater manager end up in the DevNet 500? Long before Kelvin Brooks had a career in network engineering, he was writing BASIC programs on a VTech children’s computer. Years later, while managing a movie theater, he was building automations that were adopted by other locations and caught the attention of corporate leadership. Programming was never just a job for Kelvin. It was how he solved problems. In this episode of The Art of Network Engineering, recorded at Network Field ...",
+      "guests": [
+        {
+          "name": "Kelvin Brooks",
+          "imageUrl": null,
+          "href": "https://qwertysage.com"
+        }
+      ],
+      "artworkUrl": null,
+      "youtube": {
+        "videoId": "AuaSUGSI2LQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/AuaSUGSI2LQ/maxresdefault.jpg",
+        "watchUrl": "https://www.youtube.com/watch?v=AuaSUGSI2LQ"
+      }
+    },
+    {
       "id": "Buzzsprout-20100634",
       "slug": "the-ccna-isn-t-enough-what-gets-you-hired-in-network-engineering",
       "title": "The CCNA Isn't Enough: What Gets You Hired in Network Engineering",
