@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-01T13:00:08.339355Z",
-  "total_videos": 674,
+  "last_updated": "2026-12-02T11:05:07.391389Z",
+  "total_videos": 675,
   "videos": [
+    {
+      "video_id": "AuaSUGSI2LQ",
+      "title": "How Does a Movie Theater Manager End Up in the DevNet 500?",
+      "title_norm": "how does a movie theater manager end up in the devnet 500",
+      "url": "https://www.youtube.com/watch?v=AuaSUGSI2LQ",
+      "published_at": "2026-12-02T11:00:31Z"
+    },
     {
       "video_id": "V9kC6dY7OIo",
       "title": "AI’s Godfather Is Worried—Could It Help or Harm Us? #shorts",
