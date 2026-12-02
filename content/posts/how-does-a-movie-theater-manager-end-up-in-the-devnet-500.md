@@ -9,13 +9,9 @@ author: "Andy Lapteff"
 ---
 ## How Does a Movie Theater Manager End Up in the DevNet 500?
 
-Before Kelvin Brooks was automating networks, he was automating business processes at a movie theater.
+Before Kelvin Brooks was automating networks, he was automating business processes at a movie theater. He was a theater manager who happened to know how to program. He saw opportunities to make things more efficient, built solutions, and eventually had some of his work adopted by other locations. People at the corporate office started talking about him.
 
-He was a theater manager who happened to know how to program. He saw opportunities to make things more efficient, built solutions, and eventually had some of his work adopted by other locations. People at the corporate office started talking about him.
-
-How many of us are waiting for the right job, the right certification, or permission from our employer before we start developing and applying new technical skills?
-
-Not Kelvin.
+How many of us are waiting for the right job, the right certification, or permission from our employer before we start developing and applying new technical skills? Not Kelvin.
 
 ### Programming before it was a profession
 
@@ -41,11 +37,9 @@ You start learning Python. Then you realize you need to understand Git. Then com
 
 Every new thing I learn seems to introduce five more things I don't know. So I asked Kelvin how he balances technical breadth and depth.
 
-His advice was to develop strong fundamentals, become good at two or three complementary disciplines, and find the intersection between them.
+His advice was to develop strong fundamentals, become good at two or three complementary disciplines, and find the intersection between them. For Kelvin, those disciplines are networking, automation, and security.
 
-For Kelvin, those disciplines are networking, automation, and security.
-
-You need enough knowledge to recognize problems, understand potential solutions, and know where to find help. You don't necessarily need expert-level knowledge in every technology you encounter.
+You need enough knowledge to recognize problems, understand potential solutions, and know where to find help. You don't need expert-level knowledge in every technology you encounter.
 
 As someone who spent years working in traditional networking, I found that perspective particularly useful.
 
@@ -67,9 +61,7 @@ Building an automation is one skill. Getting an organization comfortable using i
 
 I've failed every certification exam I've ever taken on my first attempt. It's apparently part of my process.
 
-So imagine my surprise when Kelvin, who had been programming since elementary school, told me he failed Cisco's Enterprise Core exam multiple times before passing it.
-
-He described the Enterprise Core and Dev Core as two of the hardest certification exams he'd ever taken.
+So imagine my surprise when Kelvin, who had been programming since elementary school, told me he failed Cisco's Enterprise Core exam multiple times before passing it. He described the Enterprise Core and Dev Core as two of the hardest certification exams he'd ever taken.
 
 I think it's important for people to hear these stories. We see someone's accomplishments on LinkedIn, but we rarely see the failed attempts, the hours spent studying, or the sacrifices that went into earning those credentials.
 
@@ -93,9 +85,7 @@ What I keep coming back to in Kelvin's story is that movie theater.
 
 He didn't need to be a network engineer to start automating. He had problems to solve, a skill he enjoyed using, and the curiosity to put it to work.
 
-Whatever your current role, there are opportunities around you to develop new skills and apply them to real problems.
-
-You might be surprised where those opportunities take you.
+Whatever your current role, there are opportunities around you to develop new skills and apply them to real problems. You might be surprised where those opportunities take you.
 
 You can also find Kelvin's work at [QWERTY Sage](https://qwertysage.com), see his full [guest bio on AONE](https://artofnetworkengineering.com/guests/kelvin-brooks), and explore our growing collection of free networking and automation resources at [artofnetworkengineering.com](https://artofnetworkengineering.com).
 
