@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-03T13:00:07.878862Z",
-  "total_videos": 676,
+  "last_updated": "2026-12-04T11:05:07.776961Z",
+  "total_videos": 677,
   "videos": [
+    {
+      "video_id": "oBfpVcPDbRo",
+      "title": "AI Agents, Chatbots, and the Fight for Digital Trust #shorts",
+      "title_norm": "ai agents chatbots and the fight for digital trust shorts",
+      "url": "https://www.youtube.com/watch?v=oBfpVcPDbRo",
+      "published_at": "2026-12-03T13:02:47Z"
+    },
     {
       "video_id": "ksdn_8f_yLY",
       "title": "Workflow Automation: Test Every Process Before Production #shorts",
