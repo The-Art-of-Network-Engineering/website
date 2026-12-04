@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-04T11:05:07.776961Z",
-  "total_videos": 677,
+  "last_updated": "2026-12-04T13:00:08.115153Z",
+  "total_videos": 678,
   "videos": [
+    {
+      "video_id": "G9mjVD4AMo0",
+      "title": "Building Trust in AI Agents: What Developers Need to Know #shorts",
+      "title_norm": "building trust in ai agents what developers need to know shorts",
+      "url": "https://www.youtube.com/watch?v=G9mjVD4AMo0",
+      "published_at": "2026-12-04T12:54:38Z"
+    },
     {
       "video_id": "oBfpVcPDbRo",
       "title": "AI Agents, Chatbots, and the Fight for Digital Trust #shorts",
