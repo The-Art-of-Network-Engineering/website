@@ -11,6 +11,16 @@ export function Footer() {
           <p className="mt-4 text-sm">
             <Link href="/listen">All podcast apps</Link>
           </p>
+          <p className="mt-2 text-sm">
+            <a
+              href="https://www.buzzsprout.com/2127872/support"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent-green"
+            >
+              Support the show
+            </a>
+          </p>
           <div className="mt-4 flex flex-wrap gap-2">
             {social.map(({ href, label, Icon }) => (
               <a

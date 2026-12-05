@@ -164,6 +164,28 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Support CTA */}
+      <section className="py-10 border-t border-border">
+        <SectionLabel>Support the Show</SectionLabel>
+        <h2 className="mt-4 font-display text-2xl md:text-3xl leading-snug max-w-3xl">
+          Help keep the conversations going.
+        </h2>
+        <p className="mt-4 max-w-2xl text-text-muted">
+          The Art of Network Engineering runs on listener support. A few dollars a month covers
+          hosting and editing, and keeps the show independent.
+        </p>
+        <div className="mt-6">
+          <a
+            href="https://www.buzzsprout.com/2127872/support"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block bg-accent-green text-bg font-semibold px-6 py-3 rounded-sm hover:opacity-90 transition-opacity"
+          >
+            Support the show →
+          </a>
+        </div>
+      </section>
+
       <StatsBand />
 
       {/* Sponsor CTA */}
