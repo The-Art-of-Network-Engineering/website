@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-07T11:05:08.477997Z",
-  "total_videos": 680,
+  "last_updated": "2026-12-07T13:00:09.412953Z",
+  "total_videos": 681,
   "videos": [
+    {
+      "video_id": "tGVuOEn1c4o",
+      "title": "AI as a Thought Partner: Where It Helps—and Falls Short #shorts",
+      "title_norm": "ai as a thought partner where it helpsand falls short shorts",
+      "url": "https://www.youtube.com/watch?v=tGVuOEn1c4o",
+      "published_at": "2026-12-07T12:58:24Z"
+    },
     {
       "video_id": "_dx5YgMuxNw",
       "title": "AI’s Unprecedented Speed: Can Infrastructure Keep Up? #shorts",
