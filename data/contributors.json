@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-12T11:31:40.999294+00:00",
+  "updated_at": "2026-12-07T11:31:23.217100+00:00",
   "source": "buzzsprout admin contributors",
   "profiles": {
     "adam-hill": {
@@ -20,7 +20,7 @@
     "andy-lapteff": {
       "name": "Andy Lapteff",
       "role": "Host",
-      "bio": "<p>Andy Lapteff is the Senior Product Marketing Manager for Data Center at Nokia, where he develops strategic content that drives awareness and engagement across the portfolio. Drawing on decades of experience in technical roles at Juniper, Fiserv, Comcast, and Verizon, Andy brings deep credibility and a practitioner’s perspective to his marketing work.&nbsp;</p><p><br></p><p>Andy is an active contributor to the networking community through his podcast, The Art of Network Engineering, and his leadership in the Pennsylvania Networking User Group.</p><p><br></p><p>In his spare time, Andy enjoys the outdoors with his family, photography, BBQ, playing guitar, fishing, running, and reading.</p><p><br><br></p>"
+      "bio": "<p>Andy Lapteff is the Senior Product Marketing Manager for Data Center at Nokia, where he develops strategic content that drives awareness and engagement across the portfolio. Drawing on decades of experience in technical roles at Juniper, Fiserv, Comcast, and Verizon, Andy brings deep credibility and a practitioner’s perspective to his marketing work.&nbsp;</p><p>Andy is an active contributor to the networking community through his podcast, The Art of Network Engineering, and his leadership in the Pennsylvania Networking User Group.</p><p>In his spare time, Andy enjoys the outdoors with his family, photography, BBQ, playing guitar, fishing, running, and reading.</p><p><br><br></p>"
     },
     "anil-varanasi": {
       "name": "Anil Varanasi",
@@ -45,7 +45,7 @@
     "bart-smeding": {
       "name": "Bart Smeding",
       "role": "Guest",
-      "bio": "<p>As a dedicated professional specializing in network and infrastructure automation, I am passionate about helping companies embrace automation to streamline their operations. My expertise lies in building robust automation platforms, seamlessly onboarding both brownfield and greenfield networks, and delivering comprehensive training to ensure teams can independently utilize and expand these platforms.</p>"
+      "bio": "<p>Bart is a network and infrastructure automation professional, passionate about helping companies embrace automation to streamline their operations. His expertise lies in building robust automation platforms, seamlessly onboarding both brownfield and greenfield networks, and delivering comprehensive training to ensure teams can independently utilize and expand these platforms.</p>"
     },
     "beau-toop": {
       "name": "Beau Toop",
@@ -256,6 +256,11 @@
       "name": "Keith Barker",
       "role": "Guest",
       "bio": "<h1>Nugget trainer since 2012</h1><p><br></p><p>“The best part of being a trainer is making a difference in the life of a student. When a motivated learner and the correct training meet at the right time, the results are amazing.”</p><p><br></p><p>Keith Barker discovered a love for computers and networking in 1984 and began his IT career in 1985 at Electronic Data Systems (EDS). He has worked with companies including Paramount Pictures, Blue Cross, and several government agencies. Keith loves to teach and spends most of his time creating fun and useful videos for CBT Nuggets.<br><br><b>Connect with Keith:</b></p><ul><li><a href=\"https://www.youtube.com/user/Keith6783\">YouTube</a></li><li><br></li></ul><p><b>Certifications: </b>Cisco CCIE (2x), CISSP, Network+, Security+, VMware, Palo Alto, Check Point</p><p><br></p><p><b>Areas of expertise: </b>Networking and Security</p><p><br></p><p><br></p>"
+    },
+    "kelvin-brooks": {
+      "name": "Kelvin Brooks",
+      "role": "Guest",
+      "bio": "<p>Techie, learning and evolving in a highly dynamic industry.&nbsp; Currently on a mission to learn, grow, procure certifications and to add value to myself, customers, employers, and communities I'm associated with.<br><br>Although I love all areas of information technology, my top five areas are: Networking and Telecommunications,&nbsp; System Administration, Automation &amp; Orchestration, Security, and Cloud.<br><br>Skills and Technologies:<br>Cisco Networking, Routing and Switching, Site-to-site VPN, IPsec, Cisco ASAs, Cisco Anyconnect, CLI, Automation, Programmibility, Orchestration, APIs, Python, Powershell, Bash, Java, C++, HTML, Fiber Troubleshooting, Ethernet and Coaxial Cabling, Linux, Microsoft Windows, Mobile Device Repair, Printer Support, Webex, VoIP, POTS (Telephony), AWS, Ansible.<br><br>Certifications:<br>CCNP R/S, CCSP, Cisco DevNet Associate, AWS SAA</p>"
     },
     "kevin-camacho": {
       "name": "Kevin Camacho",
