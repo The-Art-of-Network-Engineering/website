@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-08T11:05:07.020083Z",
-  "total_videos": 681,
+  "last_updated": "2026-12-08T13:00:08.611219Z",
+  "total_videos": 682,
   "videos": [
+    {
+      "video_id": "w-BESS6AcM0",
+      "title": "Neural Networks: Are We Building a Digital Brain? #shorts",
+      "title_norm": "neural networks are we building a digital brain shorts",
+      "url": "https://www.youtube.com/watch?v=w-BESS6AcM0",
+      "published_at": "2026-12-08T12:58:28Z"
+    },
     {
       "video_id": "tGVuOEn1c4o",
       "title": "AI as a Thought Partner: Where It Helps—and Falls Short #shorts",
