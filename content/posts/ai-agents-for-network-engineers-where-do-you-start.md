@@ -57,7 +57,7 @@ John wanted an agent to gather information from routers in Cisco Modeling Labs (
 
 Using natural language, he described the task, identified the tools the agent should use, and requested a human approval checkpoint before the agent wrote anything to NetBox.
 
-[Itential's platform](https://www.itential.com/cloud-platform/) provided the environment to create, run, and govern the agent.
+[Itential's platform](https://www.itential.com/cloud-platform/?utm_source=aone&utm_medium=paid-program&utm_campaign=episode) provided the environment to create, run, and govern the agent.
 
 We watched as the agent collected device information, compared it with NetBox, and presented 18 proposed inventory writes for human review.
 
