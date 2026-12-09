@@ -122,7 +122,7 @@ Begin with a manageable problem that delivers real value.
 
 ## Open-source infrastructure agent skills
 
-John introduced Itential's [open-source infrastructure agent skills](https://infraagentskills.ai/) initiative, a community resource for sharing procedural knowledge across networking, security, and cloud technologies.
+John introduced Itential's [open-source infrastructure agent skills](https://infraagentskills.ai/?utm_source=aone&utm_medium=paid-program&utm_campaign=episode) initiative, a community resource for sharing procedural knowledge across networking, security, and cloud technologies.
 
 At the time of recording, the collection included 335 skills covering 82 vendors, with contributions from 32 people.
 
