@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-09T11:05:07.813551Z",
-  "total_videos": 683,
+  "last_updated": "2026-12-09T13:00:07.014038Z",
+  "total_videos": 684,
   "videos": [
+    {
+      "video_id": "y9URSdX8wiQ",
+      "title": "Infrastructure Validation: How to Build Trust Before Deployment #shorts",
+      "title_norm": "infrastructure validation how to build trust before deployment shorts",
+      "url": "https://www.youtube.com/watch?v=y9URSdX8wiQ",
+      "published_at": "2026-12-09T12:59:44Z"
+    },
     {
       "video_id": "1k9WmdJkC3Y",
       "title": "AI Agents for Network Engineers: Where Do You Start? | John Capobianco, Itential (Sponsored)",
