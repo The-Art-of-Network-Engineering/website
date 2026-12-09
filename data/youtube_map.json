@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-08T13:00:08.611219Z",
-  "total_videos": 682,
+  "last_updated": "2026-12-09T11:05:07.813551Z",
+  "total_videos": 683,
   "videos": [
+    {
+      "video_id": "1k9WmdJkC3Y",
+      "title": "AI Agents for Network Engineers: Where Do You Start? | John Capobianco, Itential (Sponsored)",
+      "title_norm": "ai agents for network engineers where do you start john capobianco itential sponsored",
+      "url": "https://www.youtube.com/watch?v=1k9WmdJkC3Y",
+      "published_at": "2026-12-09T11:00:02Z"
+    },
     {
       "video_id": "w-BESS6AcM0",
       "title": "Neural Networks: Are We Building a Digital Brain? #shorts",
