@@ -11,7 +11,7 @@ I've spent a good portion of my career trying to keep up with the technical inno
 
 When network automation started gaining momentum, I resisted. I knew routing and switching. I knew how to troubleshoot networks. I wasn't interested in becoming a software developer.
 
-Fortunately, people like John Capobianco helped me understand what was possible.
+Fortunately, people like [John Capobianco](https://artofnetworkengineering.com/guests/john-capobianco) helped me understand what was possible.
 
 Now, with the emergence of AI agents, Model Context Protocol (MCP), and agent skills, I'm asking familiar questions. How does all of this work? How does it fit into network operations? Where should I start?
 
