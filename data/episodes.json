@@ -7,6 +7,29 @@
   },
   "episodes": [
     {
+      "id": "Buzzsprout-20246022",
+      "slug": "ai-agents-for-network-engineers-where-do-you-start-john-capobianco-itential-sponsored",
+      "title": "AI Agents for Network Engineers: Where Do You Start? | John Capobianco, Itential (Sponsored)",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "durationSeconds": 3481,
+      "audioUrl": "https://www.buzzsprout.com/2127872/episodes/20246022-ai-agents-for-network-engineers-where-do-you-start-john-capobianco-itential-sponsored.mp3",
+      "showNotesHtml": "<p>AI agents, MCP servers, agent skills, LLMs. If you're a network engineer trying to make sense of it all, where do you start?</p><p>John Capobianco joins Andy Lapteff on The Art of Network Engineering to demystify AI agents and demonstrate how Itential makes building, deploying, and governing agents for network operations more accessible.</p><p>Through a live demonstration using Itential Platform, FlowAI, Itential Gateway, Codex, pyATS, and NetBox, John connects the dots between these emerging technologies and the operational challenges network engineers face every day.</p><p>We explore:<br />• How to build network automation agents using natural language<br />• The difference between MCP tools and agent skills<br />• Practical AI use cases for network operations<br />• How AI agents and traditional automation workflows can work together<br />• Human approvals, permissions, and governance<br />• Open-source infrastructure agent skills<br />• The evolving role of the network engineer in the age of AI</p><p>Whether you're just beginning to explore agentic AI or looking for ways to incorporate agents into your existing operations, this episode provides a practical look at what's possible and how Itential can help you get started.</p><p>Ready to build your own AI agents?</p><p>Itential is offering a free, three-hour virtual workshop where participants can build and orchestrate AI agents using real lab infrastructure.</p><p>Register for the workshop: <a href=\"https://bit.ly/virtual-workshop-aone\" rel=\"noopener noreferrer\" target=\"_blank\">https://bit.ly/virtual-workshop-aone</a> <br />Learn more about Itential: <a href=\"https://itential.com/aone\" rel=\"noopener noreferrer\" target=\"_blank\">https://itential.com/aone</a></p><p>This episode is sponsored by Itential.</p><p><br /></p><p><a target=\"_blank\" href=\"https://www.buzzsprout.com/2127872/fan_mail/new\" rel=\"noopener noreferrer\">Send us Fan Mail</a></p> <p><a rel=\"noopener noreferrer\" href=\"https://www.buzzsprout.com/2127872/support\" target=\"_blank\">Support the show</a></p><p>For everything AONE:  <a href=\"https://artofnetworkengineering.com/\" rel=\"noopener noreferrer\" target=\"_blank\">https://artofnetworkengineering.com/</a></p>",
+      "summary": "AI agents, MCP servers, agent skills, LLMs. If you're a network engineer trying to make sense of it all, where do you start? John Capobianco joins Andy Lapteff on The Art of Network Engineering to demystify AI agents and demonstrate how Itential makes building, deploying, and governing agents for network operations more accessible. Through a live demonstration using Itential Platform, FlowAI, Itential Gateway, Codex, pyATS, and NetBox, John connects the dots between these emerging technologie...",
+      "guests": [
+        {
+          "name": "John Capobianco",
+          "imageUrl": "https://storage.buzzsprout.com/yyns5gfefh68oc5papzes1qe609v",
+          "href": "https://www.automateyournetwork.ca/"
+        }
+      ],
+      "artworkUrl": null,
+      "youtube": {
+        "videoId": "1k9WmdJkC3Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1k9WmdJkC3Y/maxresdefault.jpg",
+        "watchUrl": "https://www.youtube.com/watch?v=1k9WmdJkC3Y"
+      }
+    },
+    {
       "id": "Buzzsprout-20183401",
       "slug": "how-does-a-movie-theater-manager-end-up-in-the-devnet-500",
       "title": "How Does a Movie Theater Manager End Up in the DevNet 500?",
