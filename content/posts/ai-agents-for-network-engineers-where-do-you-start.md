@@ -49,7 +49,7 @@ This distinction helped me understand how we can build the operational knowledge
 
 ## Building an agent with Itential
 
-During the episode, John walked through agent configuration in Itential FlowAI's GUI interface, then used Codex and [Itential Builder Skills](https://www.itential.com/itential-ai-skills/) to build the agent through natural-language instructions.
+During the episode, John walked through agent configuration in Itential FlowAI's GUI interface, then used Codex and [Itential Builder Skills](https://www.itential.com/itential-ai-skills/?utm_source=aone&utm_medium=paid-program&utm_campaign=episode) to build the agent through natural-language instructions.
 
 The use case was something most network engineers can relate to: keeping network documentation up to date.
 
