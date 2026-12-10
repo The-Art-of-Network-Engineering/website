@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-10T11:05:06.648892Z",
-  "total_videos": 685,
+  "last_updated": "2026-12-10T13:00:08.689236Z",
+  "total_videos": 686,
   "videos": [
+    {
+      "video_id": "8asv-ivlj4Y",
+      "title": "Why Networking Still Means Testing in Production #shorts",
+      "title_norm": "why networking still means testing in production shorts",
+      "url": "https://www.youtube.com/watch?v=8asv-ivlj4Y",
+      "published_at": "2026-12-10T12:59:23Z"
+    },
     {
       "video_id": "L-2FsugNw1k",
       "title": "From Python Scripts to Agents: AI Agents Simplified #shorts",
