@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-12T11:05:07.166568Z",
-  "total_videos": 687,
+  "last_updated": "2026-12-12T13:00:07.952589Z",
+  "total_videos": 688,
   "videos": [
+    {
+      "video_id": "B-UqByTaNwU",
+      "title": "The U.S.–China Race: What History Teaches About Safety #shorts",
+      "title_norm": "the uschina race what history teaches about safety shorts",
+      "url": "https://www.youtube.com/watch?v=B-UqByTaNwU",
+      "published_at": "2026-12-12T12:56:40Z"
+    },
     {
       "video_id": "UF6WbBVb-hk",
       "title": "Ethernet Interoperability: How Networking Became Plug-and-Play #shorts",
