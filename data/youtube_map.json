@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-11T13:00:10.213913Z",
-  "total_videos": 686,
+  "last_updated": "2026-12-12T11:05:07.166568Z",
+  "total_videos": 687,
   "videos": [
+    {
+      "video_id": "UF6WbBVb-hk",
+      "title": "Ethernet Interoperability: How Networking Became Plug-and-Play #shorts",
+      "title_norm": "ethernet interoperability how networking became plugandplay shorts",
+      "url": "https://www.youtube.com/watch?v=UF6WbBVb-hk",
+      "published_at": "2026-12-11T13:03:25Z"
+    },
     {
       "video_id": "8asv-ivlj4Y",
       "title": "Why Networking Still Means Testing in Production #shorts",
