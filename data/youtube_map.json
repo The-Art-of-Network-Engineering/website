@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-14T11:05:08.143544Z",
-  "total_videos": 689,
+  "last_updated": "2026-12-14T13:00:09.712524Z",
+  "total_videos": 690,
   "videos": [
+    {
+      "video_id": "B9DKTP_Y9r8",
+      "title": "Can AI Agents Bypass Their Guardrails? The Hook Problem #shorts",
+      "title_norm": "can ai agents bypass their guardrails the hook problem shorts",
+      "url": "https://www.youtube.com/watch?v=B9DKTP_Y9r8",
+      "published_at": "2026-12-14T12:55:38Z"
+    },
     {
       "video_id": "mdTmlTtnnrg",
       "title": "AI Is Learning Our Critical Thinking—Could It Replace Us? #shorts",
