@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-15T11:05:07.310412Z",
-  "total_videos": 690,
+  "last_updated": "2026-12-15T13:00:08.055195Z",
+  "total_videos": 691,
   "videos": [
+    {
+      "video_id": "deVqwXdJTfc",
+      "title": "Claude Debugging Skill: From 12 Hours to 4 Minutes #shorts",
+      "title_norm": "claude debugging skill from 12 hours to 4 minutes shorts",
+      "url": "https://www.youtube.com/watch?v=deVqwXdJTfc",
+      "published_at": "2026-12-15T12:55:37Z"
+    },
     {
       "video_id": "B9DKTP_Y9r8",
       "title": "Can AI Agents Bypass Their Guardrails? The Hook Problem #shorts",
