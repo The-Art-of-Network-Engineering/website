@@ -1,7 +1,7 @@
 ---
 title: "Hope Is Not a Network Uptime Strategy"
 slug: "hope-is-not-a-network-uptime-strategy"
-publishedAt: "2026-12-17"
+publishedAt: "2026-12-16"
 excerpt: "I spent years pushing configuration changes into production networks and hoping nothing would break."
 coverImage: "/blog-images/hope-is-not-a-network-uptime-strategy.jpg"
 episodeSlug: "hope-is-not-a-network-uptime-strategy"
