@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-15T13:00:08.055195Z",
-  "total_videos": 691,
+  "last_updated": "2026-12-16T11:05:07.786232Z",
+  "total_videos": 692,
   "videos": [
+    {
+      "video_id": "kTQEH_AWieA",
+      "title": "Hope Is Not a Network Uptime Strategy",
+      "title_norm": "hope is not a network uptime strategy",
+      "url": "https://www.youtube.com/watch?v=kTQEH_AWieA",
+      "published_at": "2026-12-16T11:00:38Z"
+    },
     {
       "video_id": "deVqwXdJTfc",
       "title": "Claude Debugging Skill: From 12 Hours to 4 Minutes #shorts",
