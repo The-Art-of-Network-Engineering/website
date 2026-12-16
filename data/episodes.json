@@ -7,6 +7,29 @@
   },
   "episodes": [
     {
+      "id": "Buzzsprout-20280974",
+      "slug": "hope-is-not-a-network-uptime-strategy",
+      "title": "Hope Is Not a Network Uptime Strategy",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "durationSeconds": 4051,
+      "audioUrl": "https://www.buzzsprout.com/2127872/episodes/20280974-hope-is-not-a-network-uptime-strategy.mp3",
+      "showNotesHtml": "<p>What if making 100 changes per week to a global data center network without breaking anything was business as usual?</p><p>Dr. Ahmed Abutaleb joins Andy Lapteff to share how Nokia IT is transforming network operations across its global data center infrastructure. We explore how his team uses GitOps, intent-based networking, digital twins, and AI-assisted automation to combat configuration drift, validate changes before deployment, and improve network reliability.</p><p>Ahmed shares practical lessons from running mission-critical production networks, challenging traditional approaches to change management and demonstrating how network engineers can adopt software development practices without becoming software developers.</p><p>If you've ever pushed a configuration change to production and prayed nothing would break, this one is for you.</p><p>Because hope is not a network uptime strategy. Engineering excellence is.</p><p><a target=\"_blank\" href=\"https://www.buzzsprout.com/2127872/fan_mail/new\" rel=\"noopener noreferrer\">Send us Fan Mail</a></p><p><a rel=\"noopener noreferrer\" href=\"https://www.buzzsprout.com/2127872/support\" target=\"_blank\">Support the show</a></p><p>For everything AONE:  <a href=\"https://artofnetworkengineering.com/\" rel=\"noopener noreferrer\" target=\"_blank\">https://artofnetworkengineering.com/</a></p>",
+      "summary": "What if making 100 changes per week to a global data center network without breaking anything was business as usual? Dr. Ahmed Abutaleb joins Andy Lapteff to share how Nokia IT is transforming network operations across its global data center infrastructure. We explore how his team uses GitOps, intent-based networking, digital twins, and AI-assisted automation to combat configuration drift, validate changes before deployment, and improve network reliability. Ahmed shares practical lessons from...",
+      "guests": [
+        {
+          "name": "Ahmed Abutaleb",
+          "imageUrl": "https://storage.buzzsprout.com/kje1osenwzjs3bzasj9daxe2ucci",
+          "href": "https://www.linkedin.com/in/ahmed-abutaleb-ab65233/"
+        }
+      ],
+      "artworkUrl": null,
+      "youtube": {
+        "videoId": "kTQEH_AWieA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kTQEH_AWieA/maxresdefault.jpg",
+        "watchUrl": "https://www.youtube.com/watch?v=kTQEH_AWieA"
+      }
+    },
+    {
       "id": "Buzzsprout-20246022",
       "slug": "ai-agents-for-network-engineers-where-do-you-start-john-capobianco-itential-sponsored",
       "title": "AI Agents for Network Engineers: Where Do You Start? | John Capobianco, Itential (Sponsored)",
