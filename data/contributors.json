@@ -1,11 +1,16 @@
 {
-  "updated_at": "2026-12-07T11:31:23.217100+00:00",
+  "updated_at": "2026-12-16T04:18:11.955548+00:00",
   "source": "buzzsprout admin contributors",
   "profiles": {
     "adam-hill": {
       "name": "Adam Hill",
       "role": "Guest",
       "bio": "<p>Results-oriented network engineer with extensive knowledge of network architectural design, network/systems integration, troubleshooting, and business strategy. Expertise in translating technology prowess to business needs in order to deliver effective solutions in service to colleagues and clients. Brings proven background of tier-3 level competency to complex networks, to include optimizing, automating, and streamlining enterprise, datacenter and cloud network operations</p>"
+    },
+    "ahmed-abutaleb": {
+      "name": "Ahmed Abutaleb",
+      "role": "Guest",
+      "bio": "<p>Lead Solution Architect in Nokia for Cloud Packet Core Networking. Technical lead for Tier 1 wireless service providers for solution definition, cloud networking design, migration and deployment based on the Nokia/Nuage Networks SDN/NFV &amp; IP/MPLS networking portfolio.</p>"
     },
     "aj-murray": {
       "name": "A.J. Murray",
