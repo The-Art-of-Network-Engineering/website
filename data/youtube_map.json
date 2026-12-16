@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-16T11:05:07.786232Z",
-  "total_videos": 692,
+  "last_updated": "2026-12-16T13:00:07.540232Z",
+  "total_videos": 693,
   "videos": [
+    {
+      "video_id": "NqbS--RCpSM",
+      "title": "AI Coding Hooks: Enforce Adversarial Code Reviews #shorts",
+      "title_norm": "ai coding hooks enforce adversarial code reviews shorts",
+      "url": "https://www.youtube.com/watch?v=NqbS--RCpSM",
+      "published_at": "2026-12-16T12:54:39Z"
+    },
     {
       "video_id": "kTQEH_AWieA",
       "title": "Hope Is Not a Network Uptime Strategy",
