@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-18T11:05:07.828732Z",
-  "total_videos": 694,
+  "last_updated": "2026-12-18T13:00:08.821157Z",
+  "total_videos": 695,
   "videos": [
+    {
+      "video_id": "N87iY99bC40",
+      "title": "Why Network Engineers Are Built for the Age of AI #shorts",
+      "title_norm": "why network engineers are built for the age of ai shorts",
+      "url": "https://www.youtube.com/watch?v=N87iY99bC40",
+      "published_at": "2026-12-18T12:56:52Z"
+    },
     {
       "video_id": "D4e1oCqgK0U",
       "title": "AI at Work: Stay in Control of the Why #shorts",
