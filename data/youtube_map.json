@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-19T11:05:07.710303Z",
-  "total_videos": 695,
+  "last_updated": "2026-12-19T13:00:08.099803Z",
+  "total_videos": 696,
   "videos": [
+    {
+      "video_id": "veAWTxqg5pw",
+      "title": "AI Agents: From Solutions Architecture to Live Operations #shorts",
+      "title_norm": "ai agents from solutions architecture to live operations shorts",
+      "url": "https://www.youtube.com/watch?v=veAWTxqg5pw",
+      "published_at": "2026-12-19T12:56:31Z"
+    },
     {
       "video_id": "N87iY99bC40",
       "title": "Why Network Engineers Are Built for the Age of AI #shorts",
