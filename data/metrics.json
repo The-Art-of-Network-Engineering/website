@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-18T12:50:06+00:00",
+  "updated_at": "2026-12-19T12:50:05+00:00",
   "auto": {
-    "youtube_subscribers": 11600,
-    "youtube_views": 717264,
-    "youtube_videos": 694,
-    "lifetime_downloads": 975493,
+    "youtube_subscribers": 11700,
+    "youtube_views": 719861,
+    "youtube_videos": 695,
+    "lifetime_downloads": 975773,
     "episodes": 218,
     "recent_avg_downloads": 2366,
-    "youtube_shorts_views": 338150
+    "youtube_shorts_views": 338501
   },
   "manual": {
     "x_followers": 19800,
-    "linkedin_followers": 9881,
-    "discord_members": 3506,
-    "instagram_followers": 6973,
+    "linkedin_followers": 9895,
+    "discord_members": 3505,
+    "instagram_followers": 6974,
     "tiktok_followers": 12200,
     "tiktok_post_views_365d": 595500
   },
