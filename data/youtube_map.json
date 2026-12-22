@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-21T13:00:09.413249Z",
-  "total_videos": 697,
+  "last_updated": "2026-12-22T11:05:07.916327Z",
+  "total_videos": 698,
   "videos": [
+    {
+      "video_id": "YaETI38tC5A",
+      "title": "AI Agent Orchestrator: Build a Data Lake and Find Leads #shorts",
+      "title_norm": "ai agent orchestrator build a data lake and find leads shorts",
+      "url": "https://www.youtube.com/watch?v=YaETI38tC5A",
+      "published_at": "2026-12-21T13:03:34Z"
+    },
     {
       "video_id": "wchXxEe8l2M",
       "title": "AI Agents vs. Python Scripts: What Actually Works? #shorts",
