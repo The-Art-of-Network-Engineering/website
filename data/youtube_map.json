@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-23T11:05:07.496095Z",
-  "total_videos": 699,
+  "last_updated": "2026-12-23T13:00:07.495657Z",
+  "total_videos": 700,
   "videos": [
+    {
+      "video_id": "5tugKPzEKXw",
+      "title": "Automate Your Podcast Media Kit with Python and AI #shorts",
+      "title_norm": "automate your podcast media kit with python and ai shorts",
+      "url": "https://www.youtube.com/watch?v=5tugKPzEKXw",
+      "published_at": "2026-12-23T12:54:38Z"
+    },
     {
       "video_id": "x2DPDsdPXZw",
       "title": "Make AI Review Its Own Code With This Credit System #shorts",
