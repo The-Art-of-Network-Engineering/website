@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-22T13:00:08.637051Z",
-  "total_videos": 698,
+  "last_updated": "2026-12-23T11:05:07.496095Z",
+  "total_videos": 699,
   "videos": [
+    {
+      "video_id": "x2DPDsdPXZw",
+      "title": "Make AI Review Its Own Code With This Credit System #shorts",
+      "title_norm": "make ai review its own code with this credit system shorts",
+      "url": "https://www.youtube.com/watch?v=x2DPDsdPXZw",
+      "published_at": "2026-12-22T13:00:38Z"
+    },
     {
       "video_id": "YaETI38tC5A",
       "title": "AI Agent Orchestrator: Build a Data Lake and Find Leads #shorts",
