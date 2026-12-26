@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-25T13:00:09.041199Z",
-  "total_videos": 701,
+  "last_updated": "2026-12-26T11:05:08.159833Z",
+  "total_videos": 702,
   "videos": [
+    {
+      "video_id": "pfFlr1bN_tU",
+      "title": "AI Agents Bypassing Hooks? Why Real-Time Monitoring Matters #shorts",
+      "title_norm": "ai agents bypassing hooks why realtime monitoring matters shorts",
+      "url": "https://www.youtube.com/watch?v=pfFlr1bN_tU",
+      "published_at": "2026-12-25T13:04:33Z"
+    },
     {
       "video_id": "rWTjlZjyQXw",
       "title": "AI Agents Explained: Why Controls and Context Matter #shorts",
