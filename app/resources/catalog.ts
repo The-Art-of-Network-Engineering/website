@@ -52,6 +52,7 @@ export const labs: Link[] = [
   { name: 'EVE-NG', href: 'https://www.eve-ng.net/', note: 'Browser-accessible network emulator. Popular in study groups, supports a wide range of vendor images.' },
   { name: 'Cisco Modeling Labs (CML) Free', href: 'https://www.cisco.com/c/en/us/products/cloud-systems-management/modeling-labs/index.html', note: 'Cisco\'s official simulator. The free tier is enough to practice most CCNA / CCNP scenarios on real IOS XE / NX-OS images.' },
   { name: 'Cisco Packet Tracer', href: 'https://www.netacad.com/cisco-packet-tracer', note: 'Lightweight Cisco simulator from Networking Academy. Great for first labs and quick what-ifs; not a substitute for CML when topology fidelity matters.' },
+  { name: 'PacketSpan', href: 'https://packetspan.com/', note: 'Network simulator that runs in the browser, nothing to install. Cable devices, type Cisco-style commands, and follow a packet hop by hop. The sandbox and seven starter labs open without an account; the CCNA labs and lessons are free. Good for first labs; use CML when you need real IOS images.' },
 ];
 
 export const rfcs: Link[] = [
