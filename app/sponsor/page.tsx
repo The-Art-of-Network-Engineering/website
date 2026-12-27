@@ -60,11 +60,6 @@ const packages = [
     desc: 'A full-length episode built around your product, team, or story. Andy hosts, you bring a voice. Audio and YouTube.',
   },
   {
-    name: 'Newsletter Ad',
-    tag: 'The Shortest Path newsletter',
-    desc: 'Your message in The Shortest Path, our newsletter for network engineers, priced by placement: featured, standard, or classified.',
-  },
-  {
     name: 'Sponsored Blog Post',
     tag: 'Evergreen · SEO',
     desc: 'An AONE-written blog post covering your company, product, or service. Permanent and searchable on the AONE blog, and promoted across our channels.',
