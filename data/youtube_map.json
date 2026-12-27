@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-27T11:05:07.410170Z",
-  "total_videos": 703,
+  "last_updated": "2026-12-27T13:00:09.000365Z",
+  "total_videos": 704,
   "videos": [
+    {
+      "video_id": "8AYJGPDBrEU",
+      "title": "AI Memory Explained: Build Reusable Context with Markdown #shorts",
+      "title_norm": "ai memory explained build reusable context with markdown shorts",
+      "url": "https://www.youtube.com/watch?v=8AYJGPDBrEU",
+      "published_at": "2026-12-27T12:58:30Z"
+    },
     {
       "video_id": "L4kLMdFS5dI",
       "title": "AI Agent Skills: Faster Troubleshooting with Context #shorts",
