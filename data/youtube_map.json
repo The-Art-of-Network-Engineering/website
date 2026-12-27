@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-26T13:00:09.123266Z",
-  "total_videos": 702,
+  "last_updated": "2026-12-27T11:05:07.410170Z",
+  "total_videos": 703,
   "videos": [
+    {
+      "video_id": "L4kLMdFS5dI",
+      "title": "AI Agent Skills: Faster Troubleshooting with Context #shorts",
+      "title_norm": "ai agent skills faster troubleshooting with context shorts",
+      "url": "https://www.youtube.com/watch?v=L4kLMdFS5dI",
+      "published_at": "2026-12-26T13:04:37Z"
+    },
     {
       "video_id": "pfFlr1bN_tU",
       "title": "AI Agents Bypassing Hooks? Why Real-Time Monitoring Matters #shorts",
