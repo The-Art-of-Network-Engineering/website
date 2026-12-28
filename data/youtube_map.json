@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-28T11:05:07.554514Z",
-  "total_videos": 704,
+  "last_updated": "2026-12-28T13:00:08.593013Z",
+  "total_videos": 705,
   "videos": [
+    {
+      "video_id": "cQWGmtzUErw",
+      "title": "AI Agents Explained: Models, Harnesses, and Context #shorts",
+      "title_norm": "ai agents explained models harnesses and context shorts",
+      "url": "https://www.youtube.com/watch?v=cQWGmtzUErw",
+      "published_at": "2026-12-28T12:58:36Z"
+    },
     {
       "video_id": "8AYJGPDBrEU",
       "title": "AI Memory Explained: Build Reusable Context with Markdown #shorts",
