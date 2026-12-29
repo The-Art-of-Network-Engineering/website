@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-29T11:05:07.214599Z",
-  "total_videos": 705,
+  "last_updated": "2026-12-29T13:00:08.000767Z",
+  "total_videos": 706,
   "videos": [
+    {
+      "video_id": "PJEnVWZHuH8",
+      "title": "AI Agents Explained: Tools, Skills, and Smarter Goals #shorts",
+      "title_norm": "ai agents explained tools skills and smarter goals shorts",
+      "url": "https://www.youtube.com/watch?v=PJEnVWZHuH8",
+      "published_at": "2026-12-29T12:56:33Z"
+    },
     {
       "video_id": "cQWGmtzUErw",
       "title": "AI Agents Explained: Models, Harnesses, and Context #shorts",
