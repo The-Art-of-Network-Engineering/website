@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-29T13:00:08.000767Z",
-  "total_videos": 706,
+  "last_updated": "2026-12-30T11:05:08.259374Z",
+  "total_videos": 707,
   "videos": [
+    {
+      "video_id": "gKKmR3zTRVM",
+      "title": "When AI Writes Your Code, You Still Own the Consequences",
+      "title_norm": "when ai writes your code you still own the consequences",
+      "url": "https://www.youtube.com/watch?v=gKKmR3zTRVM",
+      "published_at": "2026-12-30T11:00:16Z"
+    },
     {
       "video_id": "PJEnVWZHuH8",
       "title": "AI Agents Explained: Tools, Skills, and Smarter Goals #shorts",
