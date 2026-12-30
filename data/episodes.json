@@ -13,6 +13,29 @@
       "publishedAt": "2026-12-30T11:00:00.000Z",
       "durationSeconds": 2570,
       "audioUrl": "https://www.buzzsprout.com/2127872/episodes/20336530-when-ai-writes-your-code-you-still-own-the-consequences.mp3",
+      "showNotesHtml": "<p>AI has unlocked the ability to create software for people who never learned how to code. But what happens when that software breaks?<br /><br />Generating code has never been easier. Understanding, troubleshooting, and maintaining reliable software is where your value as an engineer resides.<br /><br />In this episode of The Art of Network Engineering, recorded at AutoCon 6, software engineer and network automation educator Erika Dietrick (@erika_thedev) explores the growing gap between what AI enables network engineers to build and what they understand about what was built. <br /><br />Erika challenges the assumption that network engineers need to become software developers, explains which coding fundamentals matter, and shares how AI can accelerate the learning process without replacing the need for engineering expertise.<br /><br />We discuss:<br />- The difference between generating code and engineering reliable software.<br />- The risks of vibe coding in production environments.<br />- Why network engineering expertise remains essential to automation.<br />- The coding fundamentals network engineers actually need.<br />- How to use AI to develop programmatic thinking.<br />- Whether to prioritize learning Python or AI agents.<br />- Who is accountable when AI-generated automation fails.<br /><br />Because when AI writes your code, you own the consequences.<br /><br />**Connect with Erika Dietrick**</p><p><br />YouTube<br />https://www.youtube.com/@erika_thedev<br />LinkedIn<br />https://www.linkedin.com/in/erikadietrick/<br />Free Learn to Code Using AI course<br />https://www.youtube.com/playlist?list=PLvfm4aNXLC8wiJs-YGVQXUwukv06z5NJS<br /><br />**For everything AONE**<br />https://artofnetworkengineering.com/<br /><br />#NetworkEngineering #NetworkAutomation #AI</p>",
+      "summary": "AI has unlocked the ability to create software for people who never learned how to code. But what happens when that software breaks? Generating code has never been easier. Understanding, troubleshooting, and maintaining reliable software is where your value as an engineer resides. In this episode of The Art of Network Engineering, recorded at AutoCon 6, software engineer and network automation educator Erika Dietrick (@erika_thedev) explores the growing gap between what AI enables network...",
+      "guests": [
+        {
+          "name": "Erika Dietrick",
+          "imageUrl": "https://yt3.ggpht.com/sMtbJQyucD379lAaOQXVkcmlLZYznkxk6VxYb51zxpe_wMyqfvgZcDRBAzt0d5dZd4D4VKegpw=s800-c-k-c0x00ffffff-no-rj",
+          "href": "https://www.linkedin.com/in/erikadietrick/"
+        }
+      ],
+      "artworkUrl": null,
+      "youtube": {
+        "videoId": "gKKmR3zTRVM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gKKmR3zTRVM/maxresdefault.jpg",
+        "watchUrl": "https://www.youtube.com/watch?v=gKKmR3zTRVM"
+      }
+    },
+    {
+      "id": "Buzzsprout-20336530",
+      "slug": "when-ai-writes-your-code-you-still-own-the-consequences",
+      "title": "When AI Writes Your Code, You Still Own the Consequences",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "durationSeconds": 2570,
+      "audioUrl": "https://www.buzzsprout.com/2127872/episodes/20336530-when-ai-writes-your-code-you-still-own-the-consequences.mp3",
       "showNotesHtml": "<p>AI has unlocked the ability to create software for people who never learned how to code. But what happens when that software breaks?<br /><br />Generating code has never been easier. Understanding, troubleshooting, and maintaining reliable software is where your value as an engineer resides.<br /><br />In this episode of The Art of Network Engineering, recorded at AutoCon 6, software engineer and network automation educator Erika Dietrick (@erika_thedev) explores the growing gap between what AI enables network engineers to build and what they understand about what was built.&nbsp;<br /><br />Erika challenges the assumption that network engineers need to become software developers, explains which coding fundamentals matter, and shares how AI can accelerate the learning process without replacing the need for engineering expertise.<br /><br />We discuss:<br />- The difference between generating code and engineering reliable software.<br />- The risks of vibe coding in production environments.<br />- Why network engineering expertise remains essential to automation.<br />- The coding fundamentals network engineers actually need.<br />- How to use AI to develop programmatic thinking.<br />- Whether to prioritize learning Python or AI agents.<br />- Who is accountable when AI-generated automation fails.<br /><br />Because when AI writes your code, you own the consequences.<br /><br />**Connect with Erika Dietrick**</p><p><br />YouTube<br />https://www.youtube.com/@erika_thedev<br />LinkedIn<br />https://www.linkedin.com/in/erikadietrick/<br />Free Learn to Code Using AI course<br />https://www.youtube.com/playlist?list=PLvfm4aNXLC8wiJs-YGVQXUwukv06z5NJS<br /><br />**For everything AONE**<br />https://artofnetworkengineering.com/<br /><br />#NetworkEngineering #NetworkAutomation #AI</p>",
       "summary": "AI has unlocked the ability to create software for people who never learned how to code. But what happens when that software breaks? Generating code has never been easier. Understanding, troubleshooting, and maintaining reliable software is where your value as an engineer resides. In this episode of The Art of Network Engineering, recorded at AutoCon 6, software engineer and network automation educator Erika Dietrick (@erika_thedev) explores the growing gap between what AI enables network...",
       "guests": [
