@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2026-12-30T13:00:07.383845Z",
-  "total_videos": 707,
+  "last_updated": "2026-12-31T11:05:06.992302Z",
+  "total_videos": 708,
   "videos": [
+    {
+      "video_id": "-4SWPNaraQk",
+      "title": "Building AI Agents: Why Clear Instructions and Boundaries Matter #shorts",
+      "title_norm": "building ai agents why clear instructions and boundaries matter shorts",
+      "url": "https://www.youtube.com/watch?v=-4SWPNaraQk",
+      "published_at": "2026-12-30T13:04:31Z"
+    },
     {
       "video_id": "gKKmR3zTRVM",
       "title": "When AI Writes Your Code, You Still Own the Consequences",
