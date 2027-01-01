@@ -17,6 +17,7 @@ export const certifications: Link[] = [
   { name: 'Wireshark Certified Network Analyst (WCNA)', href: 'https://www.wiresharktraining.com/certification.html', note: 'The recognized credential for packet analysis. If you live in pcaps, this one carries weight.' },
   { name: 'Professor Messer Security+ Training', href: 'https://www.professormesser.com/security-plus/sy0-701/sy0-701-training-course/', note: 'Free video course covering the CompTIA Security+ objectives, a common entry point for engineers moving into security roles.' },
   { name: 'NIST Cybersecurity Framework', href: 'https://www.nist.gov/cyberframework', note: 'Vendor-neutral reference for how organizations identify, protect, detect, respond, and recover. Helps network engineers understand how security work is structured.' },
+  { name: 'roadmap.sh DevOps Roadmap', href: 'https://roadmap.sh/devops', note: 'A visual skill map showing what to learn to move from operations into DevOps or platform roles. Helps NOC engineers see which steps matter and in what order.' },
 ];
 
 export const courses: Link[] = [
@@ -171,6 +172,9 @@ export const automation: Link[] = [
   { name: 'NetBox Documentation', href: 'https://netboxlabs.com/docs/netbox/', note: 'Official docs for NetBox, the source-of-truth tool for documenting IPs, devices, cabling, and more. Helps you keep network documentation accurate and queryable.' },
   { name: 'NetBox Documentation', href: 'https://netboxlabs.com/docs/netbox/en/stable/', note: 'Official docs for NetBox, the source-of-truth tool many teams use to track IPs, devices, and cabling for automation workflows.' },
   { name: 'Nornir Documentation', href: 'https://nornir.readthedocs.io/en/latest/', note: 'Python automation framework for network engineers who want to run tasks across many devices without learning a separate DSL.' },
+  { name: 'Google SRE Workbook: Postmortem Culture', href: 'https://sre.google/workbook/postmortem-culture/', note: 'Google\'s guide to writing blameless postmortems and learning from incidents, useful when you need to document changes and failures without pointing fingers.' },
+  { name: 'Network Automation with Ansible (Jason Edelman / Network to Code blog)', href: 'https://blog.networktocode.com/', note: 'Posts on moving from manual NOC work into automation, with real examples of Ansible and Python in network roles. Good for engineers planning a shift past ticket queues.' },
+  { name: 'NetBox Documentation', href: 'https://docs.netbox.dev/en/stable/', note: 'Official docs for NetBox, the source of truth tool most teams build automation around. Shows how to model sites, devices, IPs, and cables so scripts can pull real data.' },
 ];
 
 export const gitGithub: Link[] = [
