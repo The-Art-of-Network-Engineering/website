@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2027-01-01T13:00:10.844102Z",
-  "total_videos": 709,
+  "last_updated": "2027-01-02T11:05:06.694128Z",
+  "total_videos": 710,
   "videos": [
+    {
+      "video_id": "By_HViSaExo",
+      "title": "MTU Troubleshooting: The Overlooked Fix for Bouncing Tunnels #shorts",
+      "title_norm": "mtu troubleshooting the overlooked fix for bouncing tunnels shorts",
+      "url": "https://www.youtube.com/watch?v=By_HViSaExo",
+      "published_at": "2027-01-01T13:02:32Z"
+    },
     {
       "video_id": "5pPSesP6Sv8",
       "title": "AI Agent Orchestration: Give Your Scripts a Brain with n8n #shorts",
