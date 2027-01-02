@@ -1,8 +1,15 @@
 {
   "channel_id": "UCqY5QnYKJZE8tH7yhxmN5DA",
-  "last_updated": "2027-01-02T11:05:06.694128Z",
-  "total_videos": 710,
+  "last_updated": "2027-01-02T13:00:08.601064Z",
+  "total_videos": 711,
   "videos": [
+    {
+      "video_id": "Na-AbSnG6Ck",
+      "title": "AI Memory Explained: Context Windows, Compaction, and Limits #shorts",
+      "title_norm": "ai memory explained context windows compaction and limits shorts",
+      "url": "https://www.youtube.com/watch?v=Na-AbSnG6Ck",
+      "published_at": "2027-01-02T12:56:33Z"
+    },
     {
       "video_id": "By_HViSaExo",
       "title": "MTU Troubleshooting: The Overlooked Fix for Bouncing Tunnels #shorts",
